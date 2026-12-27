@@ -1,0 +1,12 @@
+{
+    "name": "linkedin-adblocker-v3",
+    "version": "1.0",
+    "scripts": {
+        "test": "jest"
+    },
+    "devDependencies": {
+        "jest": "^29.7.0",
+        "jest-environment-jsdom": "^29.7.0",
+        "jest-chrome": "0.8.0"
+    }
+}
